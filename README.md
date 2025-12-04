@@ -271,17 +271,32 @@ npm run lint
 
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new)
 
+**Quick Deployment:**
 1. Push your code to GitHub
 2. Import your repository in Vercel
-3. Add environment variables:
-   - `OPENAI_API_KEY` (optional)
+3. Add environment variable: `OPENAI_API_KEY` (optional)
 4. Deploy
+
+📖 **Detailed Instructions:** See [VERCEL_DEPLOYMENT.md](VERCEL_DEPLOYMENT.md) for step-by-step guide
+
+📋 **Complete Guide:** See [DEPLOYMENT.md](DEPLOYMENT.md) for all deployment options
+
+### Vercel CLI Deployment
+
+```bash
+# Install Vercel CLI
+npm i -g vercel
+
+# Login and deploy
+vercel login
+vercel --prod
+```
 
 ### Deploy to Other Platforms
 
 This is a standard Next.js application and can be deployed to:
-- **Netlify** - Full Next.js support
-- **Railway** - One-click deployment
+- **Netlify** - Full Next.js support with serverless functions
+- **Railway** - One-click deployment with automatic HTTPS
 - **AWS/Azure/GCP** - Docker or serverless deployment
 - **Self-hosted** - Using `npm run build` and `npm start`
 
@@ -289,8 +304,9 @@ This is a standard Next.js application and can be deployed to:
 
 ```env
 OPENAI_API_KEY=sk-your-production-api-key
-NODE_ENV=production
 ```
+
+> **Note:** The app works in mock mode without an API key, making it demo-ready immediately.
 
 ## Customization
 
